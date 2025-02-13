@@ -8,7 +8,7 @@ Reserving DOIs in batches, despite the new program, has become easier than ever.
 ![Reserve 1](https://github.com/user-attachments/assets/05809451-af81-4d3a-89d0-167aba57d5f9)  
 
 ### Step 2: Drag the First Row to the Number of Desired Reserved DOIs + 1  
-![Reserve 2](https://github.com/user-attachments/assets/fcc462d9-e573-4282-bf1b-111ec64f4919)  
+![Reserve 2](https://github.com/user-attachments/assets/ffbcf4ea-63fd-4609-a4cc-b6494aeef392)
 
 ### Step 3: Select the Top Cell of the Column you would like to Fill. Hover your Mouse on the Green Square in the Corner  
 ![Reserve 3](https://github.com/user-attachments/assets/1a373a27-bc32-4a39-8cda-d9c0fdeef2c2)  
@@ -17,7 +17,8 @@ Reserving DOIs in batches, despite the new program, has become easier than ever.
 ![Reserve 4](https://github.com/user-attachments/assets/5af312da-aeb1-44bf-9d21-9b82ad73e697)  
   
 ### Step 5: Repeat Steps 3 and 4 until all Columns are Filled  
-![Reserve 5](https://github.com/user-attachments/assets/6e0e8810-5ca4-41c8-8d47-a5b246124abf)  
+![Reserve 5](https://github.com/user-attachments/assets/d8e52a6f-8d8c-4b27-9f13-85572b0d9960)
+
   
 ### Step 6: Save the XLSX as a CSV if not a CSV Already, and Move onto the DOI-Parser Program  
   
