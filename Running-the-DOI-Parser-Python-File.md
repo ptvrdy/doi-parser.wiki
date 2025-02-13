@@ -28,4 +28,4 @@ First, close the command prompt and open up your file directory to your DOI-Pars
 These files are important and track the DOI Updates/Reserves/Mints you created. The CSV file for DOI Results is especially helpful if you created reserves and you need to give those DOIs out. 
 
 # Congratulations!
-You are now done with your DOI work and the DOI-Parser program. Congratulations on successfully using the DOI-Parser program. It becomes easier with time, and soon you won't need the steps. Happy DOI Updating!
+You are now done with your DOI work and the DOI-Parser program. Congratulations on successfully using the DOI-Parser program. It becomes easier with time, and soon you won't need the steps. Contact me for any questions or errors. If you run into an issue, raise an issue in the "Issues" tab. Happy DOI Updating!
