@@ -26,13 +26,16 @@ Reserving DOIs in batches, despite the new program, has become easier than ever.
 If you prefer to use metadata of actual records, such as metadata for a bulk cataloging spreadsheet, there is a workflow for that too. If you would like to use existing metadata, and not generic metadata, please use the "Headings Only" XLSX or CSV. Then copy the columns of your metadata spreadsheet to the "Headings Only" spreadsheet. Save that spreadsheet as a CSV if it is not one already and then proceed to the DOI-Parser Program.
 
 ### Headings Only (All Headings)
-[DOI_Headings.csv](https://github.com/user-attachments/files/18786124/DOI_Headings.csv)
-[DOI_Headings.xlsx](https://github.com/user-attachments/files/18786129/DOI_Headings.xlsx)
+[DOI_Headings.csv](https://github.com/user-attachments/files/18786124/DOI_Headings.csv)  
+
+[DOI_Headings.xlsx](https://github.com/user-attachments/files/18786129/DOI_Headings.xlsx)  
 
 ### Reserve Headings Only
-[Reserve_DOIs_Headings_Only.csv](https://github.com/user-attachments/files/18786142/Reserve_DOIs_Headings_Only.csv)
-[Reserve_DOIs_Headings_Only.xlsx](https://github.com/user-attachments/files/18786143/Reserve_DOIs_Headings_Only.xlsx)
+[Reserve_DOIs_Headings_Only.csv](https://github.com/user-attachments/files/18786142/Reserve_DOIs_Headings_Only.csv)  
+
+[Reserve_DOIs_Headings_Only.xlsx](https://github.com/user-attachments/files/18786143/Reserve_DOIs_Headings_Only.xlsx)  
 
 ### Reserve Headings with Default Data
-[Reserve_DOIs_with_Default_Data.csv](https://github.com/user-attachments/files/18786149/Reserve_DOIs_with_Default_Data.csv)
-[Reserve_DOIs_with_Default_Data.xlsx](https://github.com/user-attachments/files/18786150/Reserve_DOIs_with_Default_Data.xlsx)
+[Reserve_DOIs_with_Default_Data.csv](https://github.com/user-attachments/files/18786149/Reserve_DOIs_with_Default_Data.csv)  
+
+[Reserve_DOIs_with_Default_Data.xlsx](https://github.com/user-attachments/files/18786150/Reserve_DOIs_with_Default_Data.xlsx)  
