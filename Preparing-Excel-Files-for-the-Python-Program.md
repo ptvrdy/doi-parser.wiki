@@ -109,12 +109,20 @@ Depending on the function you would like to perform (Update, Mint, Reserve), the
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size: 14px;">This is for your Public Note/Content Note. This information is recorded as &quot;Technical Information,&quot; so it should be information about the object&#39;s record. It should not be the abstract.</span></td>
 		</tr>
 		<tr>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">ISSN</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">The ISSN field is for international Standard Series Numbers (ISSN) for that resource.&nbsp;</span></td>
+		</tr>
+		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Description</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">This is for the Abstract.</span></td>
 		</tr>
 		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Language</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">This is for the language of your item/resource</span></td>
+		</tr>
+		<tr>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Rights Statement</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">This field is where you would include any licensing and copyright information about the resource.</span></td>
 		</tr>
 		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Contracting Officer</span></td>
