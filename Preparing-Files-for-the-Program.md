@@ -112,10 +112,34 @@ Depending on the function you would like to perform (Update, Mint, Reserve), the
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Content Notes</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size: 14px;">This is for your Public Note/Content Note. This information is recorded as &quot;Technical Information,&quot; so it should be information about the object&#39;s record. It should not be the abstract.</span></td>
 		</tr>
+<tr>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">/span>Copyright Date</td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size: 14px;">This column is contains the date the resource was put into copyright or public domain in 'YYYY-MM-DD' format.</span></td>
+</tr>
 		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">ISSN</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">The ISSN field is for international Standard Series Numbers (ISSN) for that resource.&nbsp;</span></td>
 		</tr>
+<tr>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">TRIS</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">The TRIS field is for the Transportation Research Information Services (TRIS) Database Accession Number.</span></td>
+</tr>
+<tr>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">OCLC</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">The OCLC field is for OCLC Number of the resource.</span></td>
+</tr>
+<tr>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">ISBN</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">The ISBN field is for International Standard Book Number of the resource.</span></td>
+</tr>
+<tr>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Date Captured</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">The Data Captured field contains the date the resource was initially cataloged in the NTL Workroom System in 'YYYY-MM-DD' format.</span></td>
+</tr>
+<tr>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Date Modified</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">The Data Captured field contains the date the resource was last modified in the NTL Workroom System by NTL Staff in 'YYYY-MM-DD' format.</span></td>
+</tr>
 		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Description</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">This is for the Abstract.</span></td>
