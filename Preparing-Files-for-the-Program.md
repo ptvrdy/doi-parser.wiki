@@ -88,6 +88,10 @@ Depending on the function you would like to perform (Update, Mint, Reserve), the
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">sm:Contributor</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Person contributor of item/resource&nbsp;<span style="font-size: 14px;"><span style="font-size:14px;">[If recording ORCID iD separate ID with &quot;|&quot;/pipe character, ex: Doe, Jane|0000-0000-0000-1234]</span></span></span></td>
 		</tr>
+<tr>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Personal Publisher(s)</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Used for when a personal publishes a resource independently of a corporate entity (Rare).</span></td>
+</tr>
 		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">sm:Key words</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Keywords separated by a new line character or &quot;, &quot;</span></td>
