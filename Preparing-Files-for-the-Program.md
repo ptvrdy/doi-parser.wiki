@@ -150,7 +150,7 @@ Depending on the function you would like to perform (Update, Mint, Reserve), the
 		</tr>
 		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Rights Statement</span></td>
-			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">This field is where you would include any licensing and copyright information about the resource.</span></td>
+			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">This field is where you would include any licensing and copyright information about the resource. For works that are covered using Creative Commons licenses, include the license URI in this field. For items in the public domain, use "Public Domain."</span></td>
 		</tr>
 		<tr>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Contracting Officer</span></td>
