@@ -113,7 +113,7 @@ Depending on the function you would like to perform (Update, Mint, Reserve), the
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size: 14px;">This is for your Public Note/Content Note. This information is recorded as &quot;Technical Information,&quot; so it should be information about the object&#39;s record. It should not be the abstract.</span></td>
 		</tr>
 <tr>
-<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">/span>Copyright Date</td>
+<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size:14px;">Copyright Date</span></td>
 			<td class="ck_border" style="border: 2px solid rgb(221, 221, 221); padding: 10px;"><span style="font-size: 14px;">This column is contains the date the resource was put into copyright or public domain in 'YYYY-MM-DD' format.</span></td>
 </tr>
 		<tr>
