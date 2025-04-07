@@ -2,6 +2,8 @@
 
 Depending on the function you would like to perform (Update, Mint, Reserve), there may be some adjustment to headings that you would need to make before using the python program. There may be instances where you will receive a request for a DOI Update/Mint where the headings are incorrect. The chart below will describe each heading that is required for DOIs, as well as recommended headings that you should use when possible, for DOI Updates and Minting. 
 
+*Important: For all dates, format them in the 'YYYY-MM-DD' format. For all people, format their names in 'Last Name, First Name Middle Initial/Middle Name|ORCID' (ex: 'Tvrdy, Peyton C|https://orcid.org/0000-0002-9720-4725').
+
 <table align="center" class="table table-bordered table-hover" style="border: 2px solid rgb(221, 221, 221);">
 	<thead>
 		<tr>
